@@ -34,8 +34,6 @@ IT apprentice into networking, web development, automation, and Linux.
 
 ![Hardware](https://skillicons.dev/icons?i=raspberrypi)
 
-More on my tech stack at [thevictor.net](https://thevictor.net/qualifications/).
-
 ## Stats
 
 ![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GGV7373&theme=github_dark)
